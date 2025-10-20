@@ -1,0 +1,11 @@
+metier\MetierImpl.class
+config\PropertyDrivenConfig.class
+dao\DaoImpl2.class
+presentation\PresentationXML.class
+dao\DaoImpl.class
+config\DaoAliasConfig.class
+dao\DaoFile.class
+dao\IDao.class
+metier\IMetier.class
+dao\DaoApi.class
+presentation\Presentation2.class
